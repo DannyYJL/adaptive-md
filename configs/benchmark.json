@@ -1,0 +1,14 @@
+{
+  "seed": 7,
+  "n_frames": 601,
+  "synthetic_atoms": 24,
+  "lj_atoms": 27,
+  "lj_dt": 0.002,
+  "lj_stride": 5,
+  "rms_thresholds": [0.015, 0.025, 0.04, 0.065, 0.1, 0.16, 0.25, 0.4],
+  "max_threshold_multiplier": 2.5,
+  "max_gap": 80,
+  "representative_retention_target": 0.15,
+  "timing_repeats": 7,
+  "animation_frames": 100
+}

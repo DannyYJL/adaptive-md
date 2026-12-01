@@ -1,0 +1,45 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+  "platform": "macOS-15.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "processor": "arm",
+  "numpy": "2.3.5",
+  "config": {
+    "seed": 7,
+    "n_frames": 601,
+    "synthetic_atoms": 24,
+    "lj_atoms": 27,
+    "lj_dt": 0.002,
+    "lj_stride": 5,
+    "rms_thresholds": [
+      0.015,
+      0.025,
+      0.04,
+      0.065,
+      0.1,
+      0.16,
+      0.25,
+      0.4
+    ],
+    "max_threshold_multiplier": 2.5,
+    "max_gap": 80,
+    "representative_retention_target": 0.15,
+    "timing_repeats": 7,
+    "animation_frames": 100
+  },
+  "input_sha256": {
+    "intermittent": "d8a48d6d7234fdd1aaba3446ea8cafc0e5dd36e2cb1c3fe0ee9a0b6c53bd1c42",
+    "steady": "58dabe3791fd37b6df9cc012a3e59597d802c51ad725d8f03c4b041bd802ca70",
+    "drift": "c5de229e61648e971f85a1dbf22afd1eb986ffc078e9bc8fe125af3b3385b72b",
+    "lj_pulse": "7559a6b19be6454bd0a60ac1bcfc9aad52968a00b9150b49ede5f0ff5d1f0e63"
+  },
+  "xyz_read_ms_single_run": {
+    "intermittent": 29.340541979763657,
+    "steady": 29.46287498343736,
+    "drift": 28.806333983084187,
+    "lj_pulse": 33.62620799452998
+  },
+  "timing_protocol": "perf_counter; one warm-up and 7 timed calls; medians and IQRs; single process",
+  "timing_scope": "Selection includes validation; excludes XYZ I/O, reconstruction, error calculation, plotting, and threshold-sweep tuning. Reconstruction timed separately. Read times are single observations.",
+  "interpretation": "Microbenchmark of small resident arrays, not viewer FPS or production MD throughput. Timings vary by machine and load."
+}

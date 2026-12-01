@@ -1,0 +1,11 @@
+# References and attribution
+
+These sources document numerical building blocks and file conventions. The displacement-based frame selector, benchmark design, analytic controls, and project implementation are developed in this repository. The references do not establish that this sampling method is novel or that it will outperform uniform sampling on other datasets.
+
+1. **Leimkuhler, B., and Matthews, C. (2013).** *Rational Construction of Stochastic Numerical Methods for Molecular Sampling*. Applied Mathematics Research eXpress, 2013(1), 34-56. [Publisher DOI](https://doi.org/10.1093/amrx/abs010); [author preprint](https://arxiv.org/abs/1203.5428). This original paper describes splitting Langevin dynamics into drift, force, and Ornstein-Uhlenbeck substeps and discusses BAOAB. The project's [data documentation](../data/README.md) gives its implemented equations, including its center-of-mass constraint and time-dependent bath targets; the project does not reproduce the paper's equilibrium-accuracy study.
+
+2. **LAMMPS documentation.** [pair_style lj/cut command](https://docs.lammps.org/pair_lj.html). Authoritative software documentation for the standard 12-6 Lennard-Jones potential and its parameters. This repository uses that underlying potential with an explicitly documented force-shifted cutoff. It does not invoke LAMMPS or claim to reproduce the default `lj/cut` behavior.
+
+3. **Open Babel documentation.** [XYZ cartesian coordinates format](https://openbabel.org/docs/FileFormats/XYZ_cartesian_coordinates_format.html). Documents the common atom-count, comment, and element-plus-coordinate structure and multiple frames per file. This project adds its own `time`, `units`, and `source_frame` comment tokens and explicitly uses arbitrary or reduced units, rather than assuming angstroms. The parser intentionally accepts a strict plain-XYZ subset.
+
+Classmate repositories from the supplied screenshot were separately inspected as examples of project organization and explanation. Their exact links, observed patterns, and attribution are recorded in [repository structure references](repository-references.md). They are presentation references, separate from the scientific and format sources above. No code, trajectory data, figures, or prose from those repositories is included here.

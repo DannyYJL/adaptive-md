@@ -1,0 +1,44 @@
+{
+  "seed": 7,
+  "datasets": {
+    "intermittent": {
+      "kind": "analytic_control",
+      "frames": 601,
+      "atoms": 24,
+      "units": "arbitrary",
+      "sha256": "d8a48d6d7234fdd1aaba3446ea8cafc0e5dd36e2cb1c3fe0ee9a0b6c53bd1c42"
+    },
+    "steady": {
+      "kind": "analytic_control",
+      "frames": 601,
+      "atoms": 24,
+      "units": "arbitrary",
+      "sha256": "58dabe3791fd37b6df9cc012a3e59597d802c51ad725d8f03c4b041bd802ca70"
+    },
+    "drift": {
+      "kind": "analytic_control",
+      "frames": 601,
+      "atoms": 24,
+      "units": "arbitrary",
+      "sha256": "c5de229e61648e971f85a1dbf22afd1eb986ffc078e9bc8fe125af3b3385b72b"
+    },
+    "lj_pulse": {
+      "kind": "simulated_lennard_jones",
+      "frames": 601,
+      "atoms": 27,
+      "units": "reduced_LJ",
+      "sha256": "7559a6b19be6454bd0a60ac1bcfc9aad52968a00b9150b49ede5f0ff5d1f0e63"
+    }
+  },
+  "nve_integrator_check": {
+    "method": "velocity Verlet, no thermostat",
+    "n_atoms": 27,
+    "n_steps": 500,
+    "integration_timestep": 0.001,
+    "seed": 7,
+    "initial_total_energy": -36.14707847278866,
+    "final_total_energy": -36.14708922793113,
+    "max_relative_energy_drift": 7.797693964275205e-07,
+    "final_relative_energy_drift": 2.975383607908271e-07
+  }
+}
